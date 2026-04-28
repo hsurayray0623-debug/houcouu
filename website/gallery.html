@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+
+<html lang="zh-Hant"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;600;700&amp;family=Be+Vietnam+Pro:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "on-tertiary-fixed": "#0e1f13",
+                        "surface-container": "#f1ede8",
+                        "primary-fixed-dim": "#ffb4aa",
+                        "inverse-primary": "#ffb4aa",
+                        "on-error-container": "#93000a",
+                        "secondary": "#7d562d",
+                        "on-secondary-fixed": "#2c1600",
+                        "error-container": "#ffdad6",
+                        "on-secondary-fixed-variant": "#623f18",
+                        "outline-variant": "#dec0bb",
+                        "on-background": "#1c1c19",
+                        "inverse-surface": "#31302d",
+                        "on-error": "#ffffff",
+                        "on-tertiary-container": "#abc0ae",
+                        "secondary-fixed-dim": "#f0bd8b",
+                        "primary-container": "#8b261e",
+                        "background": "#fdf9f4",
+                        "tertiary-fixed": "#d3e8d5",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "surface-tint": "#a6392f",
+                        "surface-container-low": "#f7f3ee",
+                        "surface": "#fdf9f4",
+                        "on-secondary-container": "#7a532a",
+                        "surface-variant": "#e6e2dd",
+                        "tertiary-container": "#3c4f41",
+                        "surface-container-high": "#ebe8e3",
+                        "on-tertiary-fixed-variant": "#394b3d",
+                        "primary": "#6b0d0a",
+                        "secondary-container": "#ffca98",
+                        "error": "#ba1a1a",
+                        "outline": "#8b716e",
+                        "secondary-fixed": "#ffdcbd",
+                        "tertiary": "#26382b",
+                        "inverse-on-surface": "#f4f0eb",
+                        "surface-bright": "#fdf9f4",
+                        "on-secondary": "#ffffff",
+                        "on-primary-fixed": "#410001",
+                        "on-primary-container": "#ffa396",
+                        "on-surface-variant": "#57423f",
+                        "on-surface": "#1c1c19",
+                        "tertiary-fixed-dim": "#b7ccb9",
+                        "surface-container-highest": "#e6e2dd",
+                        "primary-fixed": "#ffdad5",
+                        "surface-dim": "#ddd9d5",
+                        "on-primary-fixed-variant": "#85221b"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    spacing: {
+                        "unit": "8px",
+                        "margin-mobile": "16px",
+                        "container-max": "1200px",
+                        "section-gap": "80px",
+                        "gutter": "24px"
+                    },
+                    fontFamily: {
+                        "display-lg": ["Noto Serif TC", "serif"],
+                        "body-md": ["Be Vietnam Pro", "sans-serif"],
+                        "headline-md": ["Noto Serif TC", "serif"],
+                        "label-caps": ["Be Vietnam Pro", "sans-serif"],
+                        "headline-sm": ["Noto Serif TC", "serif"],
+                        "body-lg": ["Be Vietnam Pro", "sans-serif"]
+                    },
+                    fontSize: {
+                        "display-lg": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "label-caps": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                        "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .dotted-leader {
+            flex-grow: 1;
+            border-bottom: 2px dotted #8b716e;
+            margin: 0 8px;
+            margin-bottom: 6px;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md selection:bg-primary-fixed selection:text-on-primary-fixed">
+<nav class="bg-[#F9F5F0]/90 backdrop-blur-md dark:bg-stone-900/90 fixed top-0 w-full z-50 border-b border-[#E5DED4] dark:border-stone-800 shadow-sm dark:shadow-none font-serif antialiased">
+<div class="flex justify-between items-center w-full px-8 py-4 max-w-7xl mx-auto">
+<div class="text-2xl font-bold tracking-tight text-[#8B261E] dark:text-red-500">復興閣</div>
+<div class="hidden md:flex space-x-8 items-center">
+<a class="text-stone-600 dark:text-stone-400 hover:text-[#8B261E] dark:hover:text-red-400 transition-colors" href="index.html">Home</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-[#8B261E] dark:hover:text-red-400 transition-colors" href="menu.html">Menu</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-[#8B261E] dark:hover:text-red-400 transition-colors" href="story.html">Story</a>
+<a class="text-[#8B261E] dark:text-red-500 border-b-2 border-[#8B261E] dark:border-red-500 pb-1 font-bold" href="gallery.html">Gallery</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-[#8B261E] dark:hover:text-red-400 transition-colors" href="contact.html">Contact</a>
+</div>
+<button class="bg-primary text-on-primary px-6 py-2 font-label-caps tracking-widest hover:opacity-80 transition-opacity duration-300 active:scale-95 transform">
+                Book a Table
+            </button>
+</div>
+</nav>
+<main class="pt-32">
+<header class="max-w-7xl mx-auto px-8 mb-16">
+<h1 class="font-display-lg text-display-lg text-primary mb-4">生活博物館</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+                踏入湖口老街的時光隧道。復興閣不僅是饗宴之所，更是一座承載著紅磚記憶與歲月刻痕的活建築。
+            </p>
+</header>
+<section class="max-w-7xl mx-auto px-8">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<!-- Large Feature: Architecture -->
+<div class="md:col-span-8 group relative overflow-hidden aspect-[16/9]">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Interior view of a traditional Taiwanese red brick building with tall ceilings and warm natural light filtering through wooden lattices" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCY3BFYOK_TKJkkoH0btUHNpGopL2wbf6jemvRFt3N0ksU2vvx1_6R_74YxlbC9tTct3gBtmngWf43z8dzRy40hs7oY4du2nvDg12zMcEi_XYUXF29EUJoET5iFyZqJFwJZcl00qCbcDYAZlp74MtkC7tWDQ-lJSziewQ06km8snWUxSHuJvsNmMcituTi7B4VZ5UvhVlCHF9On1x-3-u_wkiEUQN14lXFKTV55FXTsLLFEeQGDP3wDJFfFML3L8tojH6WM5RoH3aw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex flex-col justify-end p-8">
+<span class="text-on-primary-fixed bg-primary-fixed inline-block px-3 py-1 text-label-caps mb-3 w-fit">建築美學</span>
+<h2 class="text-white font-headline-md text-headline-md">百年紅磚風華</h2>
+</div>
+</div>
+<!-- Vertical: Artifacts -->
+<div class="md:col-span-4 group relative overflow-hidden aspect-[3/4]">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Close-up of vintage ceramic bowls and traditional dinnerware arranged on an old dark teak wood shelf with moody lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPfcNNCMrEt0TicENi2BMkI-FNv-fmNkz_qXRxp9mZVxXS-jzhXehljJuLmDEFxH6P4XukLwTEtqaepJ7IiUTywHtD0Hfx6CaWa_iiM9naxH12knccLZFiAt84jw-5sl3sgy9R9LS8GqzWvUr0z1jX9en3t8LQ1fLkW8TCGdxvh5mcGeC5D4ky2t4sSB1g7XZWSGZLbrg2j8T-3L-Ro77tdZiko7tptQRwAd6aILLCeyLSV5RbFS3pAydCmP-I-7yUb5AyHPV04rY"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex flex-col justify-end p-8">
+<span class="text-on-primary-fixed bg-primary-fixed inline-block px-3 py-1 text-label-caps mb-3 w-fit">文化收藏</span>
+<h2 class="text-white font-headline-sm text-headline-sm">歲月留痕的器物</h2>
+</div>
+</div>
+<!-- Bento Grid Middle Row -->
+<div class="md:col-span-4 group relative overflow-hidden aspect-square">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Elegant restaurant interior with vintage dark wood chairs and low warm amber lighting creating a nostalgic atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-NhehJaUemZnyjXs4h6nXii6kBUbtKFYHXSGnACrpWLaJcytSsTkK3IjZ8WpDRfRbINXAatT8ylopESNdHHT_Un04cBDY_zofRbgHJ9jXpzJXuzXODBekSWQEEijkAZ-ATSuTYHJ0B7TCb1-ZIErhF8pORsEFASsl40OHQDNdfZecKjcn2mBH1Y-UMKrOawJRGar0daVj3aHlibqwhtOVXg53pqY3eNEOKBov4GKmeXIPgyL-woD2Jr6EoJ_ybtIZpoCWsqUIBoo"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex flex-col justify-end p-6">
+<h2 class="text-white font-headline-sm text-headline-sm">靜謐一角</h2>
+</div>
+</div>
+<div class="md:col-span-4 group relative overflow-hidden aspect-square">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Detailed macro shot of weathered red brick wall with natural moss and textures showing historical character" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDyNiTtlqdnfg-f5TRxRnvhKWsQk_QZHfVbL3hLqHe5vFf3aTpFS9lCJ0cbd_fN2koFYbw35Tt1vY9MyjXB-yOy1VxrY9aN1deifC54nqe8xbe2OzY3vjZQigY-eINfFc5RidcMAtd3npIWkfmoEjGM3r3ITmvbE1_5nVmUpvTRewDmzTnpJDr5_2mpbPSuGmle3bzBMFOkXB_o1i0vXlUmSIKWKHl1YlUB0QMI-qwCznUv6L6RcgshSVN6YvflWxIlE8DhLeHnhks"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex flex-col justify-end p-6">
+<h2 class="text-white font-headline-sm text-headline-sm">質地與肌理</h2>
+</div>
+</div>
+<div class="md:col-span-4 group relative overflow-hidden aspect-square">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Artisanal ceramic teapot and cups set on a weathered wooden table with steam rising softly in the background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuABfht5eIfsea6jBFL1x0foKJAyVwCDMB7nwVdNQKQQp6mZSBmbU19hJdurt7KK-ssTBU38ebtSPfUg53gFpLGfIUABegvMKyrGfepkvOPnP9O-_Cb6PlUzeedh67o0M7UwTgeldKypJPdtSsJBDrxclTYU4WoMz9bS7r_4npiMsjJTZYBnZhIuvyzN6JPdrfx3WqX9di-X8EMd9eWbXbpOKVLE7OJeNZj6Z3JihEL_t1FacPKTlhLTu3NdRzu7AcVpz8psa6aqe4w"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex flex-col justify-end p-6">
+<h2 class="text-white font-headline-sm text-headline-sm">茶韻古意</h2>
+</div>
+</div>
+<!-- Wide Feature: Atmosphere -->
+<div class="md:col-span-12 group relative overflow-hidden aspect-[21/9]">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Wide shot of a dining hall with heritage lanterns hanging from the ceiling and people dining in soft shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC3YPdu_IbjhFCYCqxRZNSQ81mwz_DYJbdJhMgMKYvQrD81xnPlxK_BnzFuTHVtdCHyHXE_np_e14k3ThJBeCVjY27fz4taDswSItnh_Zxzlm2C_2JlGr2MrLy5FsYityxxQjper-roMul4tqmJkqtI4EZLEUTuHaNHkuGPbfjA0e0jkBXhFva20XWIZovUDwjfeve5RFeziZnEA4SVvIjOnVu3JhZRwFK3h1msUcGFLhWbiV1-VnkIESkZ0SFd6P-gCiSHeWQhGl4"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex flex-col justify-end p-12">
+<span class="text-on-primary-fixed bg-primary-fixed inline-block px-3 py-1 text-label-caps mb-4 w-fit">用餐氛圍</span>
+<h2 class="text-white font-display-lg text-display-lg">於歷史中品味家鄉情</h2>
+</div>
+</div>
+</div>
+</section>
+<section class="max-w-7xl mx-auto px-8 mt-section-gap mb-20">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+<div class="space-y-8">
+<div>
+<h3 class="font-headline-md text-headline-md text-primary mb-4">光影交織的午後</h3>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+                            湖口老街的陽光透過雕花木窗灑進，與屋內的暖色調燈火交織。這裡的每一件家具，都是老闆親自從各處蒐集的古件，每一張桌子都訴說著老屋的日常。
+                        </p>
+</div>
+<div class="flex flex-col gap-4">
+<div class="flex items-center">
+<span class="font-bold text-primary font-body-lg">檜木長桌</span>
+<div class="dotted-leader"></div>
+<span class="text-secondary font-label-caps">昭和年代</span>
+</div>
+<div class="flex items-center">
+<span class="font-bold text-primary font-body-lg">鑄鐵茶托</span>
+<div class="dotted-leader"></div>
+<span class="text-secondary font-label-caps">清末民初</span>
+</div>
+<div class="flex items-center">
+<span class="font-bold text-primary font-body-lg">手繪青花磁碗</span>
+<div class="dotted-leader"></div>
+<span class="text-secondary font-label-caps">景德工坊</span>
+</div>
+</div>
+</div>
+<div class="bg-surface-container p-4 border border-outline-variant shadow-inner">
+<img class="w-full aspect-square object-cover border-2 border-secondary-container" data-alt="Extreme close-up of a dark teak wood table surface showing deep grain and polished patina reflecting light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCPjR_FJrx1sKtnJkVtJBy955hI2reJ1zQBMn_foOqnWojpr8stU85gXeP_Po3NgMmeHbdYc4nPYoT8AWA60O5fk14Qwz9Cd5BhrWHFML_YN1RZWMch7lHqPl26lqN0I-hjoPLM81yEsKLmlgvaPpdhrtC9EgIeFG4Fr0c21hBxTt_4LqEI4T-2Tc784REnClyUKdNQ15nfH1F9jqowVeR8DpUtUsbeke3zvsZbGmiDx8ujLED27l-VNJKYsXz9L3WK6ExDMOH8088"/>
+</div>
+</div>
+</section>
+<!-- Artifact Display -->
+<section class="bg-surface-container-low py-20 border-y border-outline-variant">
+<div class="max-w-7xl mx-auto px-8">
+<div class="mb-12 text-center">
+<span class="text-primary font-label-caps tracking-widest block mb-2">COLLECTION</span>
+<h2 class="font-display-lg text-display-lg text-on-surface">珍貴館藏</h2>
+</div>
+<div class="flex overflow-x-auto gap-8 pb-8 no-scrollbar snap-x">
+<div class="min-w-[300px] snap-start">
+<div class="aspect-[3/4] mb-4 bg-white shadow-md overflow-hidden p-2">
+<img class="w-full h-full object-cover" data-alt="Traditional Chinese calligraphy tools and paper on a scholar's desk with soft light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDgH9nbD2P4I8JkCne4BWGmFylZ-xMcsNOD3_1-xMJH9-LvkM0VkKRz46Zxs7z9PPQw54KMRpzxVocrx5Eu8C8o50KCqMiZUF8NYVhHuqJjOmXEVGYpcfYMbhkf2_dg63tbrDK1SgslG5p6ATiFQd2-HkuYzD_Tv1gWxBG77r2T1F7HN42cmpm_rCpKm6t24dnKCBmdMbLFHk39mdrygg0XkgfHJnYWuh5Pwqpu3D9VUYIyinXRyP8mtIBAug2OlzOQPlPy6p7JTFo"/>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-primary">翰墨遺香</h4>
+<p class="text-on-surface-variant font-body-md mt-2">保留湖口文士遺留的墨寶，見證老街的文教氣息。</p>
+</div>
+<div class="min-w-[300px] snap-start">
+<div class="aspect-[3/4] mb-4 bg-white shadow-md overflow-hidden p-2">
+<img class="w-full h-full object-cover" data-alt="Old mechanical watch and clock parts on a velvet tray in a vintage display case" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPPtGmVissijWrGyo4hiIFiZP10cEBZzO3aRMaigH3bJJVRCIKtTbmxode_e9DI8mDTQy_JusHl1SusX_B1oH7kr78VW2OQn_66XxnGsVU9bW0coXARN6de6HWGQOJZKTqvhD7_AgpJr2EPqjn-Mc4E9RmklcEUQD7Y-mW8aYVhhdSd0jjl2c8OLDCYLh0QcyIZZDtbI2lVCaIqmq6xPcSn1WGP-5Sh1dQxhHoeTFUjhCSE_ztGFmBtP357ZMNp6EoidZsqNfh_jc"/>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-primary">光陰指針</h4>
+<p class="text-on-surface-variant font-body-md mt-2">記錄老街繁華歲月的座鐘，依舊低聲訴說往事。</p>
+</div>
+<div class="min-w-[300px] snap-start">
+<div class="aspect-[3/4] mb-4 bg-white shadow-md overflow-hidden p-2">
+<img class="w-full h-full object-cover" data-alt="Stack of vintage blue and white ceramic plates with floral patterns" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQaRD8Jtf5E2Bgbu_D-KAfv4WxnJBTbhswtkvwokAXsJDsmAvI0Yqgcgynx5nh2nP2rVDc8FlFRbp26hFmybrg7l0ORmkxPw4kWxVSlnC-NgD3t9hHfVGzI6G_VV4-iIDkrUyXxoBKo7Nb_KvUUbt5zS3pt45iEdh3b5JjAGnlmubvWlDIIBxBpg7ZnMmwlSj7jgNxSZVhuSDxa2-XhVWqTB8iw9rO5itk0sNxrh5Tr04_6oom7XKxXRHrYz9NdJXcLzLgur4rTPM"/>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-primary">民藝食器</h4>
+<p class="text-on-surface-variant font-body-md mt-2">每一只手繪瓷盤，都承載著台灣早期的常民美學。</p>
+</div>
+<div class="min-w-[300px] snap-start">
+<div class="aspect-[3/4] mb-4 bg-white shadow-md overflow-hidden p-2">
+<img class="w-full h-full object-cover" data-alt="Rustic wooden lanterns with carved patterns casting decorative shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIM9wNlUDUnYdHcOrwDr7KMKzcY3M0UPVQllSFAwEDo_PMh5JvZL2CcxpNprV8rQ4Qg88yGEuzHmWXxOwS-WZTdPKpZfi7oAZGwY7LLZwSs4dJoTsCAL3iWBI8mP-ocrNdbLxDBkQCXeF9ekbbp6Fdy0hIhvgcjoQOmBKJKzUzhfHuOa_Mh4U9ZnrGS3xrm4ar977mu4tkfRcrRaWa31vHKhn9-LBcuVjJxcvPi06rSWr3KR7yIzWKzZi6VVqWDxESxD63n0_Nd-o"/>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-primary">映月燈盞</h4>
+<p class="text-on-surface-variant font-body-md mt-2">手工鑿刻的木燈籠，在夜晚點亮復興閣的靈魂。</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="bg-[#F9F5F0] dark:bg-stone-950 w-full border-t border-[#E5DED4] dark:border-stone-800 mt-20 font-serif text-sm">
+<div class="max-w-7xl mx-auto px-8 py-12 flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="text-lg font-semibold text-stone-800 dark:text-stone-200">復興閣 Fuxingge</div>
+<div class="flex gap-8">
+<a class="text-stone-500 dark:text-stone-500 hover:text-[#8B261E] dark:hover:text-red-400 transition-colors" href="#">Privacy Policy</a>
+<a class="text-stone-500 dark:text-stone-500 hover:text-[#8B261E] dark:hover:text-red-400 transition-colors" href="#">Terms of Service</a>
+<a class="text-stone-500 dark:text-stone-500 hover:text-[#8B261E] dark:hover:text-red-400 transition-colors" href="#">Hukou Old Street Guide</a>
+</div>
+<div class="text-stone-500 dark:text-stone-500">© 2024 復興閣 Fuxingge. Heritage Hearth Dining.</div>
+</div>
+</footer>
+</body></html>

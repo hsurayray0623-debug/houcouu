@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+
+<html class="light" lang="zh-TW"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;600;700&amp;family=Be+Vietnam+Pro:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed": "#0e1f13",
+                        "surface-container": "#f1ede8",
+                        "primary-fixed-dim": "#ffb4aa",
+                        "inverse-primary": "#ffb4aa",
+                        "on-error-container": "#93000a",
+                        "secondary": "#7d562d",
+                        "on-secondary-fixed": "#2c1600",
+                        "error-container": "#ffdad6",
+                        "on-secondary-fixed-variant": "#623f18",
+                        "outline-variant": "#dec0bb",
+                        "on-background": "#1c1c19",
+                        "inverse-surface": "#31302d",
+                        "on-error": "#ffffff",
+                        "on-tertiary-container": "#abc0ae",
+                        "secondary-fixed-dim": "#f0bd8b",
+                        "primary-container": "#8b261e",
+                        "background": "#fdf9f4",
+                        "tertiary-fixed": "#d3e8d5",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "surface-tint": "#a6392f",
+                        "surface-container-low": "#f7f3ee",
+                        "surface": "#fdf9f4",
+                        "on-secondary-container": "#7a532a",
+                        "surface-variant": "#e6e2dd",
+                        "tertiary-container": "#3c4f41",
+                        "surface-container-high": "#ebe8e3",
+                        "on-tertiary-fixed-variant": "#394b3d",
+                        "primary": "#6b0d0a",
+                        "secondary-container": "#ffca98",
+                        "error": "#ba1a1a",
+                        "outline": "#8b716e",
+                        "secondary-fixed": "#ffdcbd",
+                        "tertiary": "#26382b",
+                        "inverse-on-surface": "#f4f0eb",
+                        "surface-bright": "#fdf9f4",
+                        "on-secondary": "#ffffff",
+                        "on-primary-fixed": "#410001",
+                        "on-primary-container": "#ffa396",
+                        "on-surface-variant": "#57423f",
+                        "on-surface": "#1c1c19",
+                        "tertiary-fixed-dim": "#b7ccb9",
+                        "surface-container-highest": "#e6e2dd",
+                        "primary-fixed": "#ffdad5",
+                        "surface-dim": "#ddd9d5",
+                        "on-primary-fixed-variant": "#85221b"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "unit": "8px",
+                        "margin-mobile": "16px",
+                        "container-max": "1200px",
+                        "section-gap": "80px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "display-lg": ["Noto Serif TC", "serif"],
+                        "body-md": ["Be Vietnam Pro", "sans-serif"],
+                        "headline-md": ["Noto Serif TC", "serif"],
+                        "label-caps": ["Be Vietnam Pro", "sans-serif"],
+                        "headline-sm": ["Noto Serif TC", "serif"],
+                        "body-lg": ["Be Vietnam Pro", "sans-serif"]
+                    },
+                    "fontSize": {
+                        "display-lg": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "label-caps": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                        "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Be Vietnam Pro', sans-serif; background-color: #fdf9f4; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .dotted-leader { flex-grow: 1; border-bottom: 2px dotted #dec0bb; margin: 0 12px 6px; }
+        .menu-slat { writing-mode: vertical-rl; text-orientation: mixed; }
+    </style>
+</head>
+<body class="text-on-surface">
+<!-- Top Navigation Bar -->
+<nav class="bg-[#F9F5F0]/90 backdrop-blur-md fixed top-0 w-full z-50 border-b border-[#E5DED4] shadow-sm">
+<div class="flex justify-between items-center w-full px-8 py-4 max-w-7xl mx-auto">
+<div class="text-2xl font-bold tracking-tight text-[#8B261E] font-display-lg">復興閣</div>
+<div class="hidden md:flex items-center gap-10 font-display-lg">
+<a class="text-stone-600 hover:text-[#8B261E] transition-colors" href="index.html">Home</a>
+<a class="text-[#8B261E] border-b-2 border-[#8B261E] pb-1 font-bold" href="menu.html">Menu</a>
+<a class="text-stone-600 hover:text-[#8B261E] transition-colors" href="story.html">Story</a>
+<a class="text-stone-600 hover:text-[#8B261E] transition-colors" href="gallery.html">Gallery</a>
+<a class="text-stone-600 hover:text-[#8B261E] transition-colors" href="contact.html">Contact</a>
+</div>
+<button class="bg-[#8B261E] text-white px-6 py-2 rounded-DEFAULT font-display-lg hover:opacity-80 transition-opacity active:scale-95 transform">
+                Book a Table
+            </button>
+</div>
+</nav>
+<main class="pt-32 pb-20 max-w-7xl mx-auto px-margin-mobile md:px-8">
+<!-- Hero Section & Categories -->
+<header class="mb-section-gap text-center">
+<h1 class="font-display-lg text-display-lg text-primary mb-4">復興食譜</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">傳承湖口老街百年的滋味，每一道菜色都是客家文化的記憶縮影，選用在地旬味食材，呈現純粹的客家本色。</p>
+<!-- Category Filter / Slats -->
+<div class="flex justify-center gap-4 mt-12 overflow-x-auto pb-4">
+<button class="px-8 py-2 bg-primary-container text-white rounded-DEFAULT font-headline-sm shadow-md active:scale-95 transition-all">主廚推薦</button>
+<button class="px-8 py-2 bg-surface-container text-on-surface-variant border border-outline-variant rounded-DEFAULT font-headline-sm hover:bg-surface-variant transition-all">湯品</button>
+<button class="px-8 py-2 bg-surface-container text-on-surface-variant border border-outline-variant rounded-DEFAULT font-headline-sm hover:bg-surface-variant transition-all">傳統私房</button>
+<button class="px-8 py-2 bg-surface-container text-on-surface-variant border border-outline-variant rounded-DEFAULT font-headline-sm hover:bg-surface-variant transition-all">甜點點心</button>
+</div>
+</header>
+<!-- Signature Dishes Section -->
+<section class="mb-section-gap">
+<div class="flex items-center gap-4 mb-12">
+<div class="h-[2px] bg-primary flex-grow"></div>
+<h2 class="font-display-lg text-headline-md text-primary shrink-0">經典客家料理 Signature</h2>
+<div class="h-[2px] bg-primary flex-grow"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+<!-- Dish Card 1 -->
+<div class="group">
+<div class="relative overflow-hidden rounded-lg mb-6 aspect-[16/9] border-2 border-[#E5DED4]">
+<img alt="客家小炒" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Close-up of traditional Hakka stir-fry with squid, pork, and celery in a cast iron wok, warm steam rising, rustic wood background" src="https://lh3.googleusercontent.com/aida/ADBb0ugKSFzUwlJl1-8hZZdQ2VlhKz8zBaX2YkZwHs0JHcoOYMFof6FJjDTwX7xCea9hbMs1vCCaHNamZfpq4_uD193dlYT9jsxG1gCk8GmcqqXH4KHZI8Fp84Rn_9-azJgbF3ogMDdtR6pN7_UMJeGQmf1rTFGFKsdeOMubx89f1v_1KL8OAVUd3EgE2Vgp3UHDBHpXIT8z41ipjk1bAj6VpltsdpkW2niJV45V3D6XjbGgsFZKgLq4RMU2xq4zm99N9qqcCQNqbweZ"/>
+<div class="absolute bottom-0 left-0 right-0 p-6 bg-gradient-to-t from-black/60 to-transparent">
+<span class="inline-block px-3 py-1 bg-primary text-white text-xs font-bold mb-2">人氣必點</span>
+</div>
+</div>
+<div class="flex items-baseline justify-between">
+<h3 class="font-display-lg text-headline-sm text-on-surface">客家小炒</h3>
+<div class="dotted-leader"></div>
+<span class="font-display-lg text-headline-sm text-primary">NT$ 280</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">嚴選黑毛五花肉、手工曬乾魷魚，與香氣濃郁的五香乾豆干，經由主廚大火快炒出陣陣鑊氣，是客家菜中最具代表性的靈魂料理。</p>
+</div>
+<!-- Dish Card 2 -->
+<div class="group">
+<div class="relative overflow-hidden rounded-lg mb-6 aspect-[16/9] border-2 border-[#E5DED4]">
+<img alt="薑絲大腸" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Glistening Hakka ginger intestines with thin strips of ginger and chili in a white ceramic dish, soft natural morning light" src="https://lh3.googleusercontent.com/aida/ADBb0ug_uKF2kWOM_tEr0j_EQKAwwKf2K6wX0cCdorATX1NX3UqLb5GjsqSKZkUGrAHKbp8j1eBAxwcqFpiaJR0RcOfGiyzdsXKqcuq9H-8QkAXZdkHwxZjRtjo0MQk1KAcY5SrTTXdRFtMQUXZFMeuUjqGudGBoPWplgN3ciy5vcyuW0Z7eGxtAqDIVHzYNZdSru7BDumPSwp6AQyuxXTJ6if64eksGOa5JwZJWVpzwNRaa0cd7esinPAN_Z96t63L3NWrR9DMcqYtpZQ"/>
+</div>
+<div class="flex items-baseline justify-between">
+<h3 class="font-display-lg text-headline-sm text-on-surface">薑絲大腸</h3>
+<div class="dotted-leader"></div>
+<span class="font-display-lg text-headline-sm text-primary">NT$ 320</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">選用每日新鮮洗淨的溫體大腸，搭配在地釀造的米醋與大量的老薑絲，入口酸爽脆嫩，薑絲的辛辣感完美平衡了大腸的豐腴滋味。</p>
+</div>
+<!-- Dish Card 3 -->
+<div class="group">
+<div class="relative overflow-hidden rounded-lg mb-6 aspect-[16/9] border-2 border-[#E5DED4]">
+<img alt="脆皮冰糖肉" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Braised pork belly with crispy caramelized skin on a dark ceramic platter, garnish of star anise and cinnamon, warm golden lighting" src="https://lh3.googleusercontent.com/aida/ADBb0uiaj-rN4THRqxl9-mTQ9Sn7eOM5GC6NbR_qk_kBOqMC9ImU5xqao5YutF_0cmLgKBzJy2LW8-0Hohcuq-efLv3Yk8CKlhqn8NrI5I9-F5JxWYxCrE4vpk8tx67QEWWBMRss2ijpVPXtGbaFQSipyWQGf7OlMSTndzGMKKtM2Fw6WfCAr7ihQf6coBJWjG5qlZuqt5fzlBBZ3Eg6z2j5tsELvzFMUgXoMTeSI_DJEAJPTjGJJeYxPZvLp4RPACTv52RLJC6Xer8wIQ"/>
+</div>
+<div class="flex items-baseline justify-between">
+<h3 class="font-display-lg text-headline-sm text-on-surface">脆皮冰糖肉</h3>
+<div class="dotted-leader"></div>
+<span class="font-display-lg text-headline-sm text-primary">NT$ 420</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">秘製冰糖滷汁慢熬四小時，外皮色澤紅亮晶瑩，口感如焦糖般酥脆，內裡肉質軟嫩即化，入口即是滿滿的醇厚膠質香氣。</p>
+</div>
+<!-- Dish Card 4 -->
+<div class="group">
+<div class="relative overflow-hidden rounded-lg mb-6 aspect-[16/9] border-2 border-[#E5DED4]">
+<img alt="脯菜蛋" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Golden-brown Hakka-style omelet with savory preserved vegetables and green onions, served on a white plate" src="https://lh3.googleusercontent.com/aida/ADBb0uiCseW-z5AE1m1YW2KtO0WfLo4nhlXJZF8SmmILRc53KkzmVEV7g-FzlDQbdxPVX6-cmp6OguJ-3oucxnPQT-t_PinbhZ07bn-vwRVotNG7KWuUsxACup_FiRTKtYbIHAvxSgMKfYRqn7PR1qjDD7ex9zLPNzH-zmWVRVxmv9NZrLoaV__HytNqcOwNPcoSIp948I1r48f7DprT_I87BmWyLvN5GUs0Tk7k9ntJZs-9U-EabjoiFqli5FMIrQrffHZeoOKsoyw8RQ"/>
+</div>
+<div class="flex items-baseline justify-between">
+<h3 class="font-display-lg text-headline-sm text-on-surface">脯菜蛋</h3>
+<div class="dotted-leader"></div>
+<span class="font-display-lg text-headline-sm text-primary">NT$ 180</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">選用客家傳統脯菜，細切後與嚴選土雞蛋一同煎至外皮金黃酥脆，內裡軟嫩飽滿，每一口都能品嚐到脯菜的鹹香與蛋香的完美融合。</p>
+</div>
+</div>
+</section>
+<!-- Bento Layout for Soups and Sides -->
+<section class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+<!-- Soups Column -->
+<div class="lg:col-span-2 bg-surface-container p-10 rounded-lg">
+<h2 class="font-display-lg text-headline-md text-primary mb-8 flex items-center gap-3">
+<span class="material-symbols-outlined text-3xl">soup_kitchen</span>
+                    湯品 Soups
+                </h2>
+<div class="space-y-8">
+<div class="flex justify-between group">
+<div class="max-w-[70%]">
+<h4 class="font-display-lg text-body-lg font-bold">老菜脯燉排骨湯</h4>
+<p class="font-body-md text-on-surface-variant">二十年陳年老菜脯與精選豬小排低溫細熬，湯頭甘甜醇厚。</p>
+</div>
+<span class="font-display-lg font-bold text-primary">NT$ 180</span>
+</div>
+<div class="flex justify-between group">
+<div class="max-w-[70%]">
+<h4 class="font-display-lg text-body-lg font-bold">福菜肉片湯</h4>
+<p class="font-body-md text-on-surface-variant">客家手作福菜，搭配鮮甜溫體五花肉片，酸香解膩。</p>
+</div>
+<span class="font-display-lg font-bold text-primary">NT$ 150</span>
+</div>
+<div class="flex justify-between group">
+<div class="max-w-[70%]">
+<h4 class="font-display-lg text-body-lg font-bold">酸菜鴨骨湯</h4>
+<p class="font-body-md text-on-surface-variant">以鹽水鴨剩餘鴨架與客家酸菜共同慢煮，韻味深長。</p>
+</div>
+<span class="font-display-lg font-bold text-primary">NT$ 220</span>
+</div>
+</div>
+</div>
+<!-- Vertical Side Menu Slat style -->
+<div class="bg-secondary-container/20 p-10 rounded-lg border border-secondary/20 relative overflow-hidden"><div class="relative overflow-hidden rounded-lg mb-6 aspect-video border border-secondary/20"><img alt="復興閣收藏" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ADBb0ujqvGvBaxotN6KS4U7FjESW68nGhbPzaDf-LXaF-UGz0QR9GX2TgTUZBZvzlkwHdzImJEeUUiDs4JWnAsm--BYIwR04hJg1JZufjbW1jPI4LcLteJKnv4ndm3AeTVYl4L4MHhLTF-T1EYUPrL-1Xzc5ad_e8t9pg2SuteDufZE7PPKL8xSVGPW5E-9rtlMgwik8jARkRhhj-AIBSnNNBkRd0iVM-6O8IkSgGRXJqlsifFQJswOLuU5Zb0IG6dsrFhgYJnKBFHAeqw"/></div>
+<div class="absolute top-0 right-0 p-4">
+<span class="material-symbols-outlined text-4xl text-secondary opacity-30">local_dining</span>
+</div>
+<h2 class="font-display-lg text-headline-md text-secondary mb-8">傳統私房 Sides</h2>
+<ul class="space-y-6">
+<li class="flex items-center justify-between border-b border-secondary/10 pb-2">
+<div class="flex items-center gap-3">
+<div class="w-2 h-2 bg-secondary rounded-full"></div>
+<span class="font-body-lg font-bold">油蔥拌麵線</span>
+</div>
+<span class="font-body-md text-secondary">NT$ 60</span>
+</li>
+<li class="flex items-center justify-between border-b border-secondary/10 pb-2">
+<div class="flex items-center gap-3">
+<div class="w-2 h-2 bg-secondary rounded-full"></div>
+<span class="font-body-lg font-bold">現炸紅糟肉</span>
+</div>
+<span class="font-body-md text-secondary">NT$ 120</span>
+</li>
+<li class="flex items-center justify-between border-b border-secondary/10 pb-2">
+<div class="flex items-center gap-3">
+<div class="w-2 h-2 bg-secondary rounded-full"></div>
+<span class="font-body-lg font-bold">涼拌蕨菜</span>
+</div>
+<span class="font-body-md text-secondary">NT$ 80</span>
+</li>
+<li class="flex items-center justify-between border-b border-secondary/10 pb-2">
+<div class="flex items-center gap-3">
+<div class="w-2 h-2 bg-secondary rounded-full"></div>
+<span class="font-body-lg font-bold">白木耳甜湯</span>
+</div>
+<span class="font-body-md text-secondary">NT$ 70</span>
+</li>
+</ul>
+<div class="mt-8 p-4 bg-[#F9F5F0] rounded border border-[#E5DED4]">
+<p class="font-label-caps text-label-caps text-secondary mb-2 uppercase">Recommended Pairing</p>
+<p class="font-body-md text-on-surface-variant italic text-sm">「我們建議搭配在地產的東方美人茶，其蜜香能完美提升客家菜的層次感。」</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#F9F5F0] border-t border-[#E5DED4] mt-20">
+<div class="max-w-7xl mx-auto px-8 py-12 flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="text-lg font-semibold text-stone-800 font-display-lg">復興閣 Fuxingge</div>
+<div class="flex gap-8 font-serif text-sm">
+<a class="text-stone-500 hover:text-[#8B261E] transition-colors" href="#">Privacy Policy</a>
+<a class="text-stone-500 hover:text-[#8B261E] transition-colors" href="#">Terms of Service</a>
+<a class="text-stone-500 hover:text-[#8B261E] transition-colors" href="#">Hukou Old Street Guide</a>
+</div>
+<div class="text-stone-500 font-serif text-sm">
+                © 2024 復興閣 Fuxingge. Heritage Hearth Dining.
+            </div>
+</div>
+</footer>
+</body></html>

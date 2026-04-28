@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+
+<html lang="zh-Hant"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;600;700&amp;family=Be+Vietnam+Pro:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Be+Vietnam+Pro', 'Noto Serif TC', serif;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed": "#0e1f13",
+                        "surface-container": "#f1ede8",
+                        "primary-fixed-dim": "#ffb4aa",
+                        "inverse-primary": "#ffb4aa",
+                        "on-error-container": "#93000a",
+                        "secondary": "#7d562d",
+                        "on-secondary-fixed": "#2c1600",
+                        "error-container": "#ffdad6",
+                        "on-secondary-fixed-variant": "#623f18",
+                        "outline-variant": "#dec0bb",
+                        "on-background": "#1c1c19",
+                        "inverse-surface": "#31302d",
+                        "on-error": "#ffffff",
+                        "on-tertiary-container": "#abc0ae",
+                        "secondary-fixed-dim": "#f0bd8b",
+                        "primary-container": "#8b261e",
+                        "background": "#fdf9f4",
+                        "tertiary-fixed": "#d3e8d5",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "surface-tint": "#a6392f",
+                        "surface-container-low": "#f7f3ee",
+                        "surface": "#fdf9f4",
+                        "on-secondary-container": "#7a532a",
+                        "surface-variant": "#e6e2dd",
+                        "tertiary-container": "#3c4f41",
+                        "surface-container-high": "#ebe8e3",
+                        "on-tertiary-fixed-variant": "#394b3d",
+                        "primary": "#6b0d0a",
+                        "secondary-container": "#ffca98",
+                        "error": "#ba1a1a",
+                        "outline": "#8b716e",
+                        "secondary-fixed": "#ffdcbd",
+                        "tertiary": "#26382b",
+                        "inverse-on-surface": "#f4f0eb",
+                        "surface-bright": "#fdf9f4",
+                        "on-secondary": "#ffffff",
+                        "on-primary-fixed": "#410001",
+                        "on-primary-container": "#ffa396",
+                        "on-surface-variant": "#57423f",
+                        "on-surface": "#1c1c19",
+                        "tertiary-fixed-dim": "#b7ccb9",
+                        "surface-container-highest": "#e6e2dd",
+                        "primary-fixed": "#ffdad5",
+                        "surface-dim": "#ddd9d5",
+                        "on-primary-fixed-variant": "#85221b"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "unit": "8px",
+                        "margin-mobile": "16px",
+                        "container-max": "1200px",
+                        "section-gap": "80px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "display-lg": ["Noto Serif TC"],
+                        "body-md": ["Be Vietnam Pro"],
+                        "headline-md": ["Noto Serif TC"],
+                        "label-caps": ["Be Vietnam Pro"],
+                        "headline-sm": ["Noto Serif TC"],
+                        "body-lg": ["Be Vietnam Pro"]
+                    },
+                    "fontSize": {
+                        "display-lg": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "label-caps": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                        "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background text-on-surface selection:bg-primary-container selection:text-on-primary-container">
+<!-- Top Navigation Bar -->
+<nav class="bg-[#F9F5F0]/90 backdrop-blur-md dark:bg-stone-900/90 fixed top-0 w-full z-50 border-b border-[#E5DED4] dark:border-stone-800 shadow-sm dark:shadow-none font-serif antialiased">
+<div class="flex justify-between items-center w-full px-8 py-4 max-w-7xl mx-auto">
+<div class="text-2xl font-bold tracking-tight text-[#8B261E] dark:text-red-500">
+                復興閣
+            </div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="text-[#8B261E] dark:text-red-500 border-b-2 border-[#8B261E] dark:border-red-500 pb-1 font-bold transform transition-transform duration-150 active:scale-95" href="index.html">Home</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-[#8B261E] dark:hover:text-red-400 transition-colors transform transition-transform duration-150 active:scale-95" href="menu.html">Menu</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-[#8B261E] dark:hover:text-red-400 transition-colors transform transition-transform duration-150 active:scale-95" href="story.html">Story</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-[#8B261E] dark:hover:text-red-400 transition-colors transform transition-transform duration-150 active:scale-95" href="gallery.html">Gallery</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-[#8B261E] dark:hover:text-red-400 transition-colors transform transition-transform duration-150 active:scale-95" href="contact.html">Contact</a>
+</div>
+<button class="bg-[#8B261E] text-white px-6 py-2 rounded-lg font-bold hover:opacity-80 transition-opacity duration-300 active:scale-95 transform">
+                Book a Table
+            </button>
+</div>
+</nav>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative h-[870px] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover brightness-75 scale-105" data-alt="Cinematic shot of Hukou Old Street at dusk with traditional red brick architecture, warm glowing lanterns, and a nostalgic atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBC-wBzgKMy1_mzjyCzgT2-0IcDFEw0K8pB3LwvqeFiSqmwUbjbawyFNsClA9pg5I_vYk_LZxg4Hf9hHWIuVeO6l4nnC-Ui89Xnd9N3x0ACwK9072pTjuRBaQDx6m8gX-n-XJklQ2RIc3dVT77JgVLIrHdfMR849pt3Rp3t8fW0LqaoA6HrgprxYLh1vElBhcJ2CYRgwQRkcuzTHsDqoBZZDOif2pu68jDvODYSr5R8_U4M2LvaoJmBEWtZI7tEAZvkdxVzOONU8Ok"/>
+<div class="absolute inset-0 bg-gradient-to-r from-[#1c1c19]/80 to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-7xl mx-auto px-8 w-full">
+<div class="max-w-2xl">
+<span class="font-label-caps text-label-caps text-on-primary-container bg-primary-container/20 px-3 py-1 rounded-full mb-6 inline-block">傳承百年的客家滋味</span>
+<h1 class="font-display-lg text-display-lg text-white mb-6">
+                        復興閣<br/>
+<span class="text-primary-fixed">湖口老街的靈魂記憶</span>
+</h1>
+<p class="font-body-lg text-body-lg text-surface-variant mb-10 leading-relaxed">
+                        坐落於新竹縣湖口老街155號，我們以最純粹的食材與職人精神，復刻延續百年的客家經典家宴。在古色古香的紅磚建築中，品味時光與火候交織的醇厚香氣。
+                    </p>
+<div class="flex gap-4">
+<button class="bg-primary text-on-primary px-8 py-4 rounded-lg font-bold shadow-lg hover:opacity-90 transition-all flex items-center gap-2">
+<span>瀏覽菜單</span>
+<span class="material-symbols-outlined" data-icon="restaurant_menu">restaurant_menu</span>
+</button>
+<button class="border-2 border-white text-white px-8 py-4 rounded-lg font-bold hover:bg-white hover:text-primary transition-all">
+                            關於我們
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Signature Dishes Bento Grid -->
+<section class="max-w-7xl mx-auto px-8 py-section-gap">
+<div class="text-center mb-16">
+<h2 class="font-headline-md text-headline-md text-on-surface mb-4">經典招牌・必嚐美味</h2>
+<div class="w-20 h-1 bg-primary mx-auto"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6 h-auto md:h-[800px]">
+<!-- Main Feature Card -->
+<div class="md:col-span-8 group relative overflow-hidden rounded-xl border border-outline-variant bg-surface-container-low shadow-sm">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Close-up of traditional Hakka Braised Pork with preserved vegetables in a rustic ceramic bowl, steam rising, natural window lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAryp272e2KMGYVE5Kiebt3tnjim97wWlwtzQAE1TjedSUrbj3Xa92_KeRsGMvL4XB6_c-GgPOZnFoyd3XvP-8DT-gjWt6VzaOoQxfypCzaAS_lxdGWp62VujRA07gEozBhIgr0KSISZGOMgfrnBImK0hm2Pl09NLBVsMODHEF_7AGAkJjeCjDE_X39pANrH26Fug7AUICvaUQW8FqY21MEoAk95lMQYVt8RdldXefGzwI47WsxpVO9ShR_XWw5VIiZK9ftwv9nMww"/>
+<div class="absolute bottom-0 left-0 right-0 p-8 bg-gradient-to-t from-black/80 to-transparent">
+<h3 class="text-white font-headline-sm text-headline-sm mb-2">客家小炒</h3>
+<p class="text-surface-variant font-body-md text-body-md max-w-lg">
+                            選用在地五花肉，佐以乾魷魚、豆干與青蔥，以大火快炒鎖住食材鮮甜，是復興閣傳承三代的代表作。
+                        </p>
+</div>
+</div>
+<!-- Secondary Card 1 -->
+<div class="md:col-span-4 group relative overflow-hidden rounded-xl border border-outline-variant bg-surface-container-low shadow-sm">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Artisanal Chinese tea ceremony set on a dark wood table with delicate porcelain cups and ancient tea leaves" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAXnE52ScMZVMee7ce50fcmVyhwcYs8RRBL_CwXawRoHCOVj5485BlEqjKvuBPurrrOYH-_PhPIRtzGDnuPs0GB7pBDO25qtLbAEPzEqkWkMkIGY7feax8Q_Wn7L5ZAM0CtLpmdTO1bkJgsg8LKQQK2b8Rq9MnL0D4LjXlXdeYDtbayDGpqi7kzb1cFtBv-yX5N8lWzL4-DKLV3rB5A9OgjiJqIUWipS1IEbwiJtG7qqPmUOkAZj57PHuyg9nmkGRWo0RrPeu_B6uQ"/>
+<div class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+<div class="text-white text-center p-6">
+<h3 class="font-headline-sm text-headline-sm mb-2">私房茶敘</h3>
+<p class="font-body-md text-body-md">精選湖口在地好茶，飯後一盞回甘。</p>
+</div>
+</div>
+</div>
+<!-- Secondary Card 2 -->
+<div class="md:col-span-4 group relative overflow-hidden rounded-xl border border-outline-variant bg-surface-container-low shadow-sm">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Steaming handmade Hakka noodles in a traditional blue and white porcelain bowl with fresh herbs and sliced meat" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCPGWmhwPUVzssAyslDekTKwY3KTh7hTcFSFTgDOrjmoM1w_i1VHn6bQJQpj8z_CkvB-XxFe_c973eLy14VoOfysW0soNZBRmSxL8jPkQvImnPJhIhUECwPIrYXURLMrhLIRJ6fuv2npWCXKD74JOy-zlO5bd7_f24YwnX0bU-E1dqUM-4mx5nyyQaLDhInA1eOtze9xaqxX-uBSM95c_KFctM2uHv5tqtVg6ymMqZ-oeB6yI61HvRul2bRRwceSEcfABe886SRKKw"/>
+<div class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+<div class="text-white text-center p-6">
+<h3 class="font-headline-sm text-headline-sm mb-2">手作粄條</h3>
+<p class="font-body-md text-body-md">堅持古法研磨，口感Q彈細緻。</p>
+</div>
+</div>
+</div>
+<!-- Secondary Card 3 -->
+<div class="md:col-span-8 group relative overflow-hidden rounded-xl border border-outline-variant bg-surface-container-low shadow-sm">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Atmospheric interior of a traditional Taiwanese restaurant with wooden beams, warm lighting, and historical artifacts" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAnJC-yYsu-RfbCV5QHCedVygRg6wzl6dYZ09URtP5OCdUqHyQ5aQdHse-zqdJJ1mSX9dIDdovl7jEsG6A9IJ5lbf64DfbJ3cLj6R8IekfzV2996_N9Os6n-kudfrWEbhw2Ya6q2z_lMYT5AE0hys4EaIWaXRm4Qiv7tXcVsMo0TMUczXVqdarxaaQBB-e4pIUpZEpetEA1aSTUTM1i3tvtANHVNSYFKsXZWm9Cd6SiV0O6lNO6j53vXSkK8v94KwCaWOslxCEwdQY"/>
+<div class="absolute bottom-0 left-0 right-0 p-8 bg-gradient-to-t from-black/80 to-transparent">
+<h3 class="text-white font-headline-sm text-headline-sm mb-2">百年時光廊道</h3>
+<p class="text-surface-variant font-body-md text-body-md">在歷史建築中用餐，體驗跨越時空的文化饗宴。</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Reservation CTA -->
+<section class="bg-surface-container py-section-gap">
+<div class="max-w-7xl mx-auto px-8">
+<div class="bg-primary text-on-primary rounded-2xl p-12 md:p-20 relative overflow-hidden">
+<div class="absolute top-0 right-0 w-1/3 h-full opacity-10 pointer-events-none">
+<span class="material-symbols-outlined text-[200px]" data-icon="restaurant">restaurant</span>
+</div>
+<div class="relative z-10 flex flex-col md:flex-row justify-between items-center gap-10">
+<div class="text-center md:text-left">
+<h2 class="font-display-lg text-display-lg mb-4">預約您的客家饗宴</h2>
+<p class="font-body-lg text-body-lg text-on-primary-container max-w-xl">
+                                週末及例假日人潮較多，建議提前預約，確保能為您與親友安排最舒適的用餐時光。
+                            </p>
+</div>
+<div class="flex flex-col gap-4 w-full md:w-auto">
+<button class="bg-secondary-fixed text-on-secondary-fixed px-10 py-5 rounded-lg font-bold text-lg hover:bg-secondary-fixed-dim transition-colors shadow-xl">
+                                立即線上訂位
+                            </button>
+<p class="text-center font-label-caps text-label-caps tracking-widest text-on-primary-container/80">
+                                訂位專線：03-599-XXXX
+                            </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Location & Details -->
+<section class="max-w-7xl mx-auto px-8 py-section-gap grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+<div>
+<h2 class="font-headline-md text-headline-md mb-8">尋味復興閣</h2>
+<div class="space-y-8">
+<div class="flex gap-4 items-start">
+<div class="p-3 bg-surface-container-high rounded-full">
+<span class="material-symbols-outlined text-primary" data-icon="location_on">location_on</span>
+</div>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-primary mb-1">店址資訊</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">新竹縣湖口鄉湖口老街 155 號</p>
+</div>
+</div>
+<div class="flex gap-4 items-start">
+<div class="p-3 bg-surface-container-high rounded-full">
+<span class="material-symbols-outlined text-primary" data-icon="schedule">schedule</span>
+</div>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-primary mb-1">營業時間</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">週二至週日 11:00 - 14:00 | 17:00 - 20:30</p>
+<p class="font-body-md text-body-md text-on-surface-variant">週一公休（遇節慶另行公告）</p>
+</div>
+</div>
+<div class="flex gap-4 items-start">
+<div class="p-3 bg-surface-container-high rounded-full">
+<span class="material-symbols-outlined text-primary" data-icon="directions_car">directions_car</span>
+</div>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-primary mb-1">交通建議</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">老街後方設有公有停車場，步行約 3 分鐘即可抵達。</p>
+</div>
+</div>
+</div>
+</div>
+<div class="h-[400px] rounded-2xl overflow-hidden shadow-lg border-4 border-surface-container-high">
+<img class="w-full h-full object-cover" data-alt="Illustrated map of Hukou Old Street showing the location of Fuxingge among traditional historic buildings" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAE-0l3Xw2kIexcLjSmN7BUqnuLq9Dc7k6kJOVAov4OYAcbzeFp_C3FqzF6JJUI932edkpPVH0ppFOuh5o7QbIghti4A_SUpRTExEwCD4Y2oyYFmxud8k41M38MTdL2A88vQKqVfmVbOCRjw5vDXRMEuxNwJ99OmZVHiQbMJD7PB0KHioB5KvMN1W4ZDKF3CnADkMo3f5_3FEdHNURd8KbfIbLWYb81BV8zW5pH8vyluLrLQNBGcsl-AR4DjNJJ8AbcalBYveNEM5c"/>
+</div>
+</section>
+</main>
+<!-- Footer Section -->
+<footer class="bg-[#F9F5F0] dark:bg-stone-950 w-full border-t border-[#E5DED4] dark:border-stone-800 mt-20 font-serif text-sm">
+<div class="max-w-7xl mx-auto px-8 py-12 flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="flex flex-col items-center md:items-start gap-2">
+<div class="text-lg font-semibold text-stone-800 dark:text-stone-200">
+                    復興閣 Fuxingge
+                </div>
+<p class="text-stone-500 dark:text-stone-500">
+                    © 2024 復興閣 Fuxingge. Heritage Hearth Dining.
+                </p>
+</div>
+<div class="flex gap-8">
+<a class="text-stone-500 dark:text-stone-500 hover:text-[#8B261E] dark:hover:text-red-400 transition-colors opacity-100" href="#">Privacy Policy</a>
+<a class="text-stone-500 dark:text-stone-500 hover:text-[#8B261E] dark:hover:text-red-400 transition-colors opacity-100" href="#">Terms of Service</a>
+<a class="text-stone-500 dark:text-stone-500 hover:text-[#8B261E] dark:hover:text-red-400 transition-colors opacity-100" href="#">Hukou Old Street Guide</a>
+</div>
+<div class="flex gap-4">
+<a class="text-[#8B261E] hover:opacity-80 transition-opacity" href="#">
+<span class="material-symbols-outlined" data-icon="share">share</span>
+</a>
+<a class="text-[#8B261E] hover:opacity-80 transition-opacity" href="#">
+<span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+</a>
+</div>
+</div>
+</footer>
+</body></html>
